@@ -4,8 +4,8 @@
 
 Built by **Lee Sangyong** and **Yu Sihyang** for the [Build Your First AI App](https://build-your-first-ai-app.devpost.com/) hackathon.
 
-- **Live demo:** https://GITHUB_USER.github.io/studymate-ai/
-- **One-click demo (no API key needed):** https://GITHUB_USER.github.io/studymate-ai/?demo
+- **Live demo:** https://ercy123.github.io/studymate-ai/
+- **One-click demo (no API key needed):** https://ercy123.github.io/studymate-ai/?demo
 
 ![StudyMate AI summary view](screenshots/summary.png)
 
@@ -47,7 +47,7 @@ Your API key is stored only in your browser (`localStorage`) and is sent only to
 
 **Locally:**
 ```bash
-git clone https://github.com/GITHUB_USER/studymate-ai.git
+git clone https://github.com/ercy123/studymate-ai.git
 cd studymate-ai
 python -m http.server 8000     # or just double-click index.html
 # open http://localhost:8000
